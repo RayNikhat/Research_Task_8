@@ -16,7 +16,7 @@ This repository contains all code, prompts, and analysis for detecting bias in L
 
 ## How to Use
 
-1. Insert your actual Task 5 statistics into each file in `prompts/` where indicated.
+
 2. Run:
 
    ```bash
